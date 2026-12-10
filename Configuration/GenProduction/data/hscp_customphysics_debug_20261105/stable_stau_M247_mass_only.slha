@@ -1,0 +1,4 @@
+Block MASS
+ 1000015 2.465422211E+02 # ~tau1
+Block END
+DECAY 1000015 0.0 # stable stau
